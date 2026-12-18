@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="br.app.figo" android:versionCode="2" android:versionName="1.1">
+ <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="35"/>
+ <queries><package android:name="com.whatsapp"/><package android:name="com.whatsapp.w4b"/></queries>
+ <application android:label="Figô" android:icon="@drawable/logo" android:allowBackup="false" android:usesCleartextTraffic="false" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+  <activity android:name=".Main" android:exported="true" android:windowSoftInputMode="adjustResize" android:configChanges="keyboardHidden|orientation|screenSize|smallestScreenSize">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity>
+  <provider android:name=".Packs" android:authorities="br.app.figo.stickers" android:exported="true" android:readPermission="com.whatsapp.sticker.READ"/>
+ </application>
+</manifest>

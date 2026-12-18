@@ -1,0 +1,6 @@
+* text=auto
+*.mp4 binary
+*.webm binary
+*.png binary
+*.woff2 binary
+*.ps1 text eol=crlf
